@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GatherGrid | Smart Event Photo Organizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="static/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">GatherGrid</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#problem">Why It Matters</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#dashboard">Demo</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#signup">Sign Up</a></li>
+        </ul>
+      </nav>
+      <button class="nav-btn">Book a Demo</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Smart event photo delivery</p>
+          <h1>Turn messy event photos into organized memories.</h1>
+          <p class="hero-description">
+            GatherGrid is a concept web app that helps event hosts sort large photo collections
+            into categories and automatically deliver guest photos through email sign-up.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#dashboard" class="btn btn-primary">View Demo</a>
+            <a href="#signup" class="btn btn-secondary">Get Started</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <h3>1,248</h3>
+              <p>Photos sorted</p>
+            </div>
+            <div class="stat-card">
+              <h3>342</h3>
+              <p>Guests matched</p>
+            </div>
+            <div class="stat-card">
+              <h3>289</h3>
+              <p>Email deliveries sent</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="panel-card">
+            <p class="panel-label">Live Event</p>
+            <h3>Spring Gala 2026</h3>
+            <div class="mini-grid">
+              <div class="mini-box">
+                <span>Category</span>
+                <strong>Portraits</strong>
+              </div>
+              <div class="mini-box">
+                <span>Matched</span>
+                <strong>86 Guests</strong>
+              </div>
+              <div class="mini-box">
+                <span>Sent</span>
+                <strong>214 Emails</strong>
+              </div>
+              <div class="mini-box">
+                <span>Status</span>
+                <strong>Organized</strong>
+              </div>
+            </div>
+            <button id="simulateUploadBtn" class="btn btn-primary full-width">
+              Simulate Upload
+            </button>
+            <p id="uploadStatus" class="status-text">Ready to process event photos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="problem section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">The problem</p>
+          <h2>Event photos get messy fast.</h2>
+          <p>
+            Between photographers, guests, shared folders, and endless camera roll uploads,
+            event images often become hard to organize, hard to find, and even harder to send
+            back to the right people.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <div class="card problem-card">
+            <h3>Before</h3>
+            <ul>
+              <li>Hundreds of unsorted images</li>
+              <li>Random file names and duplicate uploads</li>
+              <li>Guests waiting for their photos</li>
+              <li>Hosts manually sharing folders and links</li>
+            </ul>
+          </div>
+          <div class="card solution-card">
+            <h3>After</h3>
+            <ul>
+              <li>Photos grouped by category and event</li>
+              <li>Guest sign-up connected to delivery flow</li>
+              <li>Cleaner dashboard for hosts</li>
+              <li>Automatic email photo distribution</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Features</p>
+          <h2>Designed like a real product demo.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card feature-card">
+            <h3>Smart Sorting</h3>
+            <p>
+              Simulates automatically grouping event photos into useful categories like
+              portraits, candid moments, group shots, stage moments, and decor.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <h3>Guest Delivery</h3>
+            <p>
+              Guests sign up with their email and get a personalized delivery flow for their
+              event photos.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <h3>Event Dashboard</h3>
+            <p>
+              Hosts can preview categories, track upload progress, and see email delivery
+              status in one clean interface.
+            </p>
+          </article>
+
+          <article class="card feature-card">
+            <h3>Cleaner Sharing</h3>
+            <p>
+              Instead of giant folders and messy links, the experience feels intentional,
+              curated, and easy to use.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="dashboard section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Product demo</p>
+          <h2>Preview the host dashboard.</h2>
+        </div>
+
+        <div class="dashboard-layout">
+          <aside class="card sidebar-card">
+            <h3>Events</h3>
+            <ul class="event-list">
+              <li class="active-event">Spring Gala 2026</li>
+              <li>Graduation Showcase</li>
+              <li>Community Fashion Night</li>
+              <li>Brand Launch Mixer</li>
+            </ul>
+          </aside>
+
+          <div class="dashboard-main">
+            <div class="dashboard-top">
+              <div class="card dashboard-card">
+                <p>Total Photos</p>
+                <h3>1,248</h3>
+              </div>
+              <div class="card dashboard-card">
+                <p>Categories Created</p>
+                <h3>8</h3>
+              </div>
+              <div class="card dashboard-card">
+                <p>Guests Connected</p>
+                <h3>342</h3>
+              </div>
+              <div class="card dashboard-card">
+                <p>Photos Delivered</p>
+                <h3>289</h3>
+              </div>
+            </div>
+
+            <div class="dashboard-bottom">
+              <div class="card categories-card">
+                <div class="card-header">
+                  <h3>Photo Categories</h3>
+                  <span>Auto-grouped</span>
+                </div>
+                <div class="category-list">
+                  <div class="category-row"><span>Portraits</span><strong>312</strong></div>
+                  <div class="category-row"><span>Group Photos</span><strong>196</strong></div>
+                  <div class="category-row"><span>Candids</span><strong>278</strong></div>
+                  <div class="category-row"><span>Stage Moments</span><strong>144</strong></div>
+                  <div class="category-row"><span>Decor & Venue</span><strong>93</strong></div>
+                  <div class="category-row"><span>Behind the Scenes</span><strong>87</strong></div>
+                </div>
+              </div>
+
+              <div class="card guests-card">
+                <div class="card-header">
+                  <h3>Guest Delivery Status</h3>
+                  <span>Recent activity</span>
+                </div>
+                <div class="guest-list">
+                  <div class="guest-row">
+                    <span>Sarah J.</span>
+                    <button class="send-btn">Send Photos</button>
+                  </div>
+                  <div class="guest-row">
+                    <span>David M.</span>
+                    <button class="send-btn">Send Photos</button>
+                  </div>
+                  <div class="guest-row">
+                    <span>Amara T.</span>
+                    <button class="send-btn">Send Photos</button>
+                  </div>
+                  <div class="guest-row">
+                    <span>Naomi K.</span>
+                    <button class="send-btn">Send Photos</button>
+                  </div>
+                </div>
+                <p id="emailStatus" class="status-text">No deliveries triggered yet.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery preview</p>
+          <h2>See how the photos stay organized.</h2>
+        </div>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="portraits">Portraits</button>
+          <button class="filter-btn" data-filter="groups">Groups</button>
+          <button class="filter-btn" data-filter="candids">Candids</button>
+          <button class="filter-btn" data-filter="stage">Stage</button>
+          <button class="filter-btn" data-filter="decor">Decor</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card" data-category="portraits">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Portrait photo" />
+            <div class="gallery-info">
+              <h3>Guest Portraits</h3>
+              <p>Portraits</p>
+            </div>
+          </div>
+
+          <div class="gallery-card" data-category="groups">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="Group photo" />
+            <div class="gallery-info">
+              <h3>Friends & Family</h3>
+              <p>Groups</p>
+            </div>
+          </div>
+
+          <div class="gallery-card" data-category="candids">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Candid event photo" />
+            <div class="gallery-info">
+              <h3>Candid Moments</h3>
+              <p>Candids</p>
+            </div>
+          </div>
+
+          <div class="gallery-card" data-category="stage">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="Stage photo" />
+            <div class="gallery-info">
+              <h3>Stage Highlights</h3>
+              <p>Stage</p>
+            </div>
+          </div>
+
+          <div class="gallery-card" data-category="decor">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Decor photo" />
+            <div class="gallery-info">
+              <h3>Venue Details</h3>
+              <p>Decor</p>
+            </div>
+          </div>
+
+          <div class="gallery-card" data-category="portraits">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="Portrait photo 2" />
+            <div class="gallery-info">
+              <h3>Solo Guest Shots</h3>
+              <p>Portraits</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="signup" class="signup section">
+      <div class="container signup-grid">
+        <div>
+          <p class="eyebrow">Join the flow</p>
+          <h2>Connect your event and simplify photo sharing.</h2>
+          <p>
+            This demo simulates how hosts and guests would join the platform, connect their
+            event, and receive organized photo collections by email.
+          </p>
+        </div>
+
+        <form class="signup-form card" id="signupForm">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+
+          <label for="role">I am a...</label>
+          <select id="role" required>
+            <option value="">Select role</option>
+            <option value="host">Event Host</option>
+            <option value="guest">Guest</option>
+            <option value="photographer">Photographer</option>
+          </select>
+
+          <label for="eventName">Event Name</label>
+          <input type="text" id="eventName" placeholder="Ex: Spring Gala 2026" required />
+
+          <button type="submit" class="btn btn-primary full-width">Join Demo</button>
+          <p id="formMessage" class="status-text">No submission yet.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>GatherGrid</h3>
+        <p>Smart organization and delivery for event photos.</p>
+      </div>
+      <p>Concept project demo by Kimberly</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="imageModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <img id="modalImage" src="" alt="Expanded gallery image" />
+      <div class="modal-text">
+        <h3 id="modalTitle"></h3>
+        <p id="modalCategory"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
